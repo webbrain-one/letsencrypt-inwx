@@ -1,3 +1,5 @@
+
+
 # letsencrypt-inwx [![CircleCI](https://circleci.com/gh/kegato/letsencrypt-inwx.svg?style=svg)](https://circleci.com/gh/kegato/letsencrypt-inwx) [![Docker Pulls](https://img.shields.io/docker/pulls/kegato/letsencrypt-inwx.svg)](https://hub.docker.com/r/kegato/letsencrypt-inwx/) [![Crates.io](https://img.shields.io/crates/v/letsencrypt-inwx.svg)](https://crates.io/crates/letsencrypt-inwx)
 
 A small cli utility for automating the letsencrypt dns-01 challenge for domains hosted by inwx. This allows you to obtain wildcard certificates from letsencrypt.
@@ -36,7 +38,7 @@ The configuration file should look like this (without the comments):
         "no_dns_check": false,
         // optional, the amount of time in seconds to wait after creating a record, default: 5 seconds
         "wait_interval": 5,
-        // optional: the dns server to use, default: the google public dns server
+        // optional: the IP address of the dns server to use, default: the google public dns server
         "dns_server": "8.8.8.8"
     }
 }
